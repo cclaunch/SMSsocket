@@ -1,4 +1,4 @@
-# SMSconnectors
+# SMS Socket
 Socket for end of a cable that is a female SMS connector. Assemble along
 with the SMSconnector project PCB, then install on cable. 
 
