@@ -1,8 +1,9 @@
 # SMSconnectors
-connector to plug in SMS card or plug into an SMS socket
+Socket for end of a cable that is a female SMS connector. Assemble along
+with the SMSconnector project PCB, then install on cable. 
 
 Hobbyists or restorers who need to connect to an IBM Standard Modular System (SMS) 
-card or socket can use these PCBs to quickly make the connectors they need. 
+card can use these PCBs to quickly make the connectors they need. 
 
 IBM SMS was developed for their transistor generation of mainframe products, such 
 as the IBM 1401 or 7094. The plug in card from that system uses a one sided 
@@ -15,17 +16,7 @@ or push on clip connections.
 
 In addition to plug in cards with components, IBM built 'paddle connectors'
 which had the same gold plated fingers but were connected to wiring for 
-cabling within the system.
-, 
-The PCB from this project can be used to make paddle cards and sockets, 
-both with holes to solder wiring. It was designed so that two of these
-PCBs together form an SMS socket, while one can be used as a paddle
-card. 
-
-There are four holes around the outside of the PCB and by using an 
-appropriate thickness washer, a pair of cards can be assembled to 
-form the socket. One side is marked Socket for Board and the other
-is marked Insert in Sockets.
+cabling within the system.This project creates one of those.
 
 To ensure a good connection between the flat fingers of this 
 connector and the actual SMS card being inserted, I recommend
@@ -33,12 +24,6 @@ soldering on Harwin RFI Shield Fingers, part S7261-45R, which
 are 1.5mm wide surface mount parts that solder onto the fingers
 of the connector and have a springy top side. 
 
-By placing the side with the fingers down, a pair have fingers
-inside the sandwich in the proper orientation to siip over an
-SMS card or paddle board. There is an extraneous set of fingers
-on the outside of the bottom layer of the sandwich, but that 
-is an artifact of avoiding the need to build a blank bottom
-board. 
-
-A single PCB is pushed into an SMS socket with the fingers
-oriented to match the contacts. 
+This socket structure has the side notches that allow it to slide
+into the brackets that hold SMS sockets in place, such as the
+signal connector block inside an IBM 1130 system. 
