@@ -3,7 +3,7 @@ Socket for end of a cable that is a female SMS connector. Assemble along
 with the SMSconnector project PCB, then install on cable. 
 
 Hobbyists or restorers who need to connect to an IBM Standard Modular System (SMS) 
-card can use these PCBs to quickly make the connectors they need. 
+card can 3D print this component to quickly make the connectors they need. 
 
 IBM SMS was developed for their transistor generation of mainframe products, such 
 as the IBM 1401 or 7094. The plug in card from that system uses a one sided 
